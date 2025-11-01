@@ -525,7 +525,7 @@ keybinding:
     confirmInEditor: <a-enter>
     confirmInEditor-alt: <disabled>
     remove: d
-    new: "n"
+    new: "N"
     edit: e
     openFile: o
     scrollUpMain: <pgup>
@@ -597,7 +597,7 @@ keybinding:
     rebaseBranch: r
     renameBranch: R
     mergeIntoCurrentBranch: M
-    moveCommitsToNewBranch: "N"
+    moveCommitsToNewBranch: <disabled>
     viewGitFlowOptions: i
     fastForward: f
     createTag: T
